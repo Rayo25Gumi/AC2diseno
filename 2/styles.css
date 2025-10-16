@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    color: #222;
+}
+
+
+header {
+    background: #004080;
+    padding: 15px;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+}
+
+nav ul li a:hover {
+    text-decoration: underline;
+}
+
+
+.presentacion {
+    padding: 50px 20px;
+    text-align: center;
+    background: white;
+}
+
+.presentacion h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+
+.tarjetaproyectos {
+    padding: 40px 20px;
+}
+
+.tarjetaproyectos h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+.proyectos {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.proyecto {
+    background: white;
+    width: 250px;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 0 6px rgba(0,0,0,0.1);
+}
+
+.proyecto img {
+    width: 100%;
+    height: 140px;
+    background: #ccc;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.proyecto a {
+    display: block;
+    font-weight: bold;
+    color: #004080;
+    margin-bottom: 5px;
+    text-decoration: none;
+}
+
+.proyecto p {
+    font-size: 14px;
+    color: #555;
+}
+
+.tarjetahabilidades {
+    padding: 40px 20px;
+    background: white;
+}
+
+.tarjetahabilidades h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.taula {
+    width: 90%;
+    max-width: 700px;
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+.taula th {
+    background: #004080;
+    color: white;
+    padding: 10px;
+}
+
+.taula td {
+    background: #e6e6e6;
+    padding: 10px;
+}
+
+.taula tr:nth-child(even) td {
+    background: #dcdcdc;
+}
+
+
+.contacto {
+    padding: 40px 20px;
+}
+
+.contacto h2 {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+form {
+    width: 90%;
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+form input,
+form textarea {
+    padding: 10px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+}
+
+form button {
+    padding: 12px;
+    background: #004080;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+form button:hover {
+    background: #003366;
+}
+
+footer {
+    background: #004080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}

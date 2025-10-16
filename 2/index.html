@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#proyectos">Proyectos</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="inicio" class="presentacion">
+        <div class="contenedor">
+            <h2>Bienvenido</h2>
+            <p>Soy Marc, un estudiante de desarrollo web y este es mi portafolio personal.</p>
+        </div>
+    </section>
+
+    <section id="proyectos" class="tarjetaproyectos">
+        <h2>Mis Proyectos</h2>
+
+        <div class="proyectos">
+
+            <div class="proyecto">
+                <img src="img/proyecto1.png" alt="Proyecto 1">
+                <a href="https://github.com/Rayo25Gumi/ProyectoFinalProgramacion">Videojuego en Csharp</a>
+                <p>Era un videojuego hecho completamente en consola del tipo Aventura interactiva, con batallas aletaroias recogido de items e historia.</p>
+            </div>
+
+            <div class="proyecto">
+                <img src="img/proyecto2.jpeg" alt="Proyecto 2">
+                <a href="https://github.com/Rayo25Gumi/ProyectoEntornsSanayMarc">Proyecto Web interactiva</a>
+                <p>Una pagina web hecha coperatibamente que usa razor para generar la interfaz. La web se conecta con dos apis para generar texto e imagen, además repodruce sonidos al dar clic derecho</p>
+            </div>
+
+            <div class="proyecto">
+                <img src="img/proyecto3.jpeg" alt="Proyecto 3">
+                <a href="https://github.com/Rayo25Gumi/7123_20251007_exercici_MPROPI_AC3">Pequeña practica en Python</a>
+                <p>Un progrma sencillo para dar los primeros pasos en python. Usa variables, estrucuturas de control, metodos etc</p>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="habilidades" class="tarjetahabilidades">
+        <h2>Habilidades</h2>
+
+        <table class="taula">
+            <thead>
+                <tr>
+                    <th>Tecnología</th>
+                    <th>Nivel</th>
+                    <th>Observaciones</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>HTML</td>
+                    <td>Básico</td>
+                    <td>Estructura de páginas y uso correcto de etiquetas.</td>
+                </tr>
+
+                <tr>
+                    <td>CSS</td>
+                    <td>Básico</td>
+                    <td>Diseño simple: colores, márgenes y organización.</td>
+                </tr>
+
+                <tr>
+                    <td>JavaScript</td>
+                    <td>Básico</td>
+                    <td>Eventos y funciones básicas.</td>
+                </tr>
+
+                <tr>
+                    <td>PHP</td>
+                    <td>Básico</td>
+                    <td>Variables, funciones y procesamiento sencillo.</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section id="contacto" class="contacto">
+        <h2>Contacto</h2>
+
+        <form>
+            <label>Nombre:</label>
+            <input type="text" placeholder="Escribe tu nombre">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Escribe tu correo">
+
+            <label>Mensaje:</label>
+            <textarea placeholder="Escribe tu mensaje"></textarea>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Mi Portafolio – Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>
